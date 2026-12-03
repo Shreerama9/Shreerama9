@@ -12,9 +12,9 @@ I build intelligent automation systems: multi-agent architectures, LLM workflow 
 
 ### 🛠️ Stack
 
-**AI / Agents:** LangGraph · RAG · MCP · QLoRA fine-tuning · Neo4j · pgvector
-**Backend:** Python · FastAPI · Django · GraphQL
-**Frontend:** Next.js · React · TypeScript · Tailwind · Three.js
+**AI / Agents:** LangGraph · RAG · MCP · QLoRA fine-tuning · Neo4j · pgvector<br>
+**Backend:** Python · FastAPI · Django · GraphQL<br>
+**Frontend:** Next.js · React · TypeScript · Tailwind · Three.js<br>
 **Infra:** Docker · Vercel · Netlify
 
 ### 🚀 Featured work
