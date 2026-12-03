@@ -26,8 +26,12 @@ AI engineer with 3+ years building production software and enterprise generative
 
 ### 🚀 Featured work
 
+<sub>🔒 = private repo, demo on request</sub>
+
 | Project | What it is | Stack |
 |---|---|---|
+| **KG Brain** 🔒 | Self-hosted personal AI OS: ingests PDFs, docs, audio and images into a SurrealDB knowledge graph with linker, dedup and reranker agents, plus local streaming chat over it | FastAPI · SurrealDB · Ollama · Langfuse |
+| **ClipForge AI** 🔒 | Ranks the best short clips from long-form video using AI scoring, self-hosted LLMs and GPU-accelerated FFmpeg, with live WebSocket progress | Next.js · Python · FFmpeg · Ollama |
 | [SeoKnowledgeGraph](https://github.com/Shreerama9/SeoKnowledgeGraph) | SEO intelligence platform: knowledge graph, semantic search, hybrid RAG and a multi-LLM content agent | Neo4j · pgvector · Next.js |
 | [X-Ray](https://github.com/Shreerama9/X-Ray-system-EQ) | Decision forensics SDK: shows *why* an LLM or ranking pipeline made a decision | Python · SDK |
 | [humanizer-ai](https://github.com/Shreerama9/humanizer-ai) | QLoRA fine-tuning of Llama-3 8B for human-like, brand-aligned SEO content | QLoRA · Llama-3 |
