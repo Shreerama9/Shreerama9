@@ -12,8 +12,8 @@ I build intelligent automation systems: multi-agent architectures, LLM workflow 
 
 ### 🛠️ Stack
 
-**AI / Agents:** LangGraph · LangChain · RAG · MCP · OpenAI / Claude APIs
-**Backend:** Python · Django · GraphQL · Node.js
+**AI / Agents:** LangGraph · RAG · MCP · QLoRA fine-tuning · Neo4j · pgvector
+**Backend:** Python · FastAPI · Django · GraphQL
 **Frontend:** Next.js · React · TypeScript · Tailwind · Three.js
 **Infra:** Docker · Vercel · Netlify
 
@@ -21,11 +21,12 @@ I build intelligent automation systems: multi-agent architectures, LLM workflow 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [orgaflow](https://github.com/Shreerama9/orgaflow) | Multi-tenant project management with org-level data isolation and real-time collaboration | Django · GraphQL · React |
-| [stockBuddy](https://github.com/Shreerama9/stockBuddy) | AI-assisted stock tracking, analysis, alerts and news | TypeScript |
+| [SeoKnowledgeGraph](https://github.com/Shreerama9/SeoKnowledgeGraph) | SEO intelligence platform: knowledge graph, semantic search, hybrid RAG and a multi-LLM content agent | Neo4j · pgvector · Next.js |
+| [X-Ray](https://github.com/Shreerama9/X-Ray-system-EQ) | Decision forensics SDK: shows *why* an LLM or ranking pipeline made a decision | Python · SDK |
+| [humanizer-ai](https://github.com/Shreerama9/humanizer-ai) | QLoRA fine-tuning of Llama-3 8B for human-like, brand-aligned SEO content | QLoRA · Llama-3 |
+| [AEGIS](https://github.com/Shreerama9/AiSEO-Assignment) | AEO/GEO content intelligence: content scorer and query fan-out engine | FastAPI · LLMs |
+| [orgaflow](https://github.com/Shreerama9/orgaflow) | Multi-tenant project management with org-level data isolation | Django · GraphQL · React |
 | [sleep-fitness-ecommerce](https://github.com/Shreerama9/sleep-fitness-ecommerce) | Full-stack e-commerce with 3D product visualization | Next.js · Three.js · Stripe |
-| [SeoKnowledgeGraph](https://github.com/Shreerama9/SeoKnowledgeGraph) | Knowledge-graph approach to SEO analysis | Python |
-| [humanizer-ai](https://github.com/Shreerama9/humanizer-ai) | AI text humanizer | Python |
 
 ### 📈 Stats
 
