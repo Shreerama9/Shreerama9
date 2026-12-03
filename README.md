@@ -8,7 +8,7 @@ I build intelligent automation systems: multi-agent architectures, LLM workflow 
 - 🏗️ **Founding AI Engineer at Piaxis.** I build LangGraph-based Revit automation agents, Autodesk APS data pipelines and MCP-compatible AI endpoints for the AEC industry.
 - 🔬 **Research:** 3 patents, 2 publications.
 - 🌍 **Domains shipped in:** AEC, healthcare, semiconductor, industrial.
-- 🎓 Background in mechatronics engineering.
+- 🎓 Background in mechatronics engineering, AI and robotics.
 
 ### 🛠️ Stack
 
