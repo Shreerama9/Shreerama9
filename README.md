@@ -30,12 +30,17 @@ I build intelligent automation systems: multi-agent architectures, LLM workflow 
 
 ### 📈 Stats
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Shreerama9&show_icons=true&hide_border=true&theme=transparent" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreerama9&layout=compact&hide_border=true&theme=transparent" />
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shreerama9&theme=github_dark" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shreerama9&theme=github_dark" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shreerama9&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
 ### 📫 Reach me
 
-<!-- TODO: add your LinkedIn / X / email here -->
-Portfolio: _link coming soon_
+<p>
+  <a href="https://srama.co.in"><img src="https://img.shields.io/badge/Portfolio-srama.co.in-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ai@srama.co.in"><img src="https://img.shields.io/badge/Email-ai@srama.co.in-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
