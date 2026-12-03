@@ -1,5 +1,9 @@
-<h1 align="center">Hi, I'm Shreerama 👋</h1>
-<p align="center"><b>Senior AI Engineer</b> · Python backend · agentic AI systems</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:0ea5e9&height=180&section=header&text=Hi,%20I'm%20Shreerama%20👋&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Hi, I'm Shreerama" />
+
+<p align="center">
+  <a href="https://srama.co.in"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Forward+Deployed+Engineer;Full-Stack+AI+Applications;Agentic+AI+Systems" alt="Forward Deployed Engineer · Full-Stack AI Applications · Agentic AI Systems" /></a>
+</p>
+<p align="center"><b>Forward Deployed Engineer</b> · full-stack AI applications · agentic AI systems</p>
 
 ---
 
@@ -47,3 +51,5 @@ AI engineer with 3+ years building production software and enterprise generative
   <a href="https://srama.co.in"><img src="https://img.shields.io/badge/Portfolio-srama.co.in-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:ai@srama.co.in"><img src="https://img.shields.io/badge/Email-ai@srama.co.in-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:7c3aed&height=110&section=footer" alt="" />
