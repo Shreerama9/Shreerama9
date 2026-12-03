@@ -1,21 +1,24 @@
 <h1 align="center">Hi, I'm Shreerama 👋</h1>
-<p align="center"><b>Full-Stack AI Engineer</b> · multi-agent systems · RAG · AI-driven SaaS</p>
+<p align="center"><b>Senior AI Engineer</b> · Python backend · agentic AI systems</p>
 
 ---
 
-I build intelligent automation systems: multi-agent architectures, LLM workflow orchestration and production-grade AI products, from plugin to platform.
+AI engineer with 3+ years building production software and enterprise generative AI: agentic workflows, backend APIs, RAG and LLM evaluation. I own features end to end, from requirements and design through evaluation, deployment and stakeholder demos.
 
-- 🏗️ **Founding AI Engineer at Piaxis.** I build LangGraph-based Revit automation agents, Autodesk APS data pipelines and MCP-compatible AI endpoints for the AEC industry.
-- 🔬 **Research:** 3 patents, 2 publications.
-- 🌍 **Domains shipped in:** AEC, healthcare, semiconductor, industrial.
+- 💼 **Now: Senior Associate AI Developer at Indegene.** I build Cortex NextGen, an enterprise agentic AI platform: agentic RAG over pharma knowledge graphs, LLM evaluation with groundedness guardrails, and governed document ingestion.
+- 🏗️ **Before:** Founding AI Engineer at Piaxis (LangGraph multi-agent system with 40+ tools for AEC design workflows) and Founding Engineer at ThinkMetal (metal additive-manufacturing systems, firmware to cloud).
+- 🔬 **Research:** 3 patents (incl. WIPO WO2025099745A1), 2 publications in *Proc. IMechE, Part L*.
+- 🌍 **Domains shipped in:** pharma, AEC, industrial manufacturing, semiconductor, biomedical.
 - 🎓 Background in mechatronics engineering, AI and robotics.
 
 ### 🛠️ Stack
 
-**AI / Agents:** LangGraph · RAG · MCP · QLoRA fine-tuning · Neo4j · pgvector<br>
-**Backend:** Python · FastAPI · Django · GraphQL<br>
-**Frontend:** Next.js · React · TypeScript · Tailwind · Three.js<br>
-**Infra:** Docker · Vercel · Netlify
+**Agentic AI:** LangGraph · LangChain · ReAct and multi-agent orchestration · tool calling · MCP<br>
+**LLM apps:** RAG · agentic RAG · GraphRAG · LLM evaluation · Arize Phoenix · LoRA/QLoRA<br>
+**Backend:** Python · FastAPI · Pydantic · Django · GraphQL · WebSockets/SSE<br>
+**Data:** PostgreSQL · Redis · Neo4j · pgvector · Weaviate · Supabase<br>
+**Models:** OpenAI · Claude · Gemini/Vertex AI · AWS Bedrock · Groq · Ollama<br>
+**Frontend and infra:** Next.js · React · TypeScript · Docker · GCP · CI/CD
 
 ### 🚀 Featured work
 
